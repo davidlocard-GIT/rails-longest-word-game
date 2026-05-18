@@ -1,0 +1,9 @@
+<% if @word_valid && @real_word %>
+  <p>Bravo ! <%= @word %> est un mot valide !</p>
+<% elsif @word_valid && !@real_word %>
+  <p><%= @word %> n'est pas un mot anglais valide !</p>
+<% else %>
+  <p><%= @word %> ne peut pas être formé avec les lettres disponibles !</p>
+<% end %>
+
+<%= link_to "Nouvelle partie", "/new" %>
